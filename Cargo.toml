@@ -1,0 +1,15 @@
+[package]
+name = "apex_canopy"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+macroquad = "=0.4.13"
+
+[profile.dev]
+opt-level = 3
+
+[package.metadata.android]
+android_version = 31
+target_sdk_version = 31
+build_targets = ["armv7-linux-androideabi", "aarch64-linux-android"]
